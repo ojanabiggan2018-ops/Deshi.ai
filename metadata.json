@@ -1,0 +1,6 @@
+{
+  "name": "DESHIAI - Your AI Assistant",
+  "description": "Futuristic dark-themed dashboard with neon blue accents. Includes text-to-image and AI chat capabilities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
